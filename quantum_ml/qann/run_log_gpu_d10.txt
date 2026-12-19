@@ -1,0 +1,68 @@
+[09:36:22] Dropped 63 exact duplicate rows
+[09:36:52] qnn gpu fold 0 seed 42: rmse=9.0991 mse=0.11450 t=25.7s
+[09:38:46] qnn cpu fold 0 seed 42: rmse=9.0991 mse=0.11450 t=113.8s
+[09:39:14] hybrid gpu fold 0 seed 42: rmse=8.3425 mse=0.06018 t=28.4s
+[09:41:30] hybrid cpu fold 0 seed 42: rmse=8.3423 mse=0.06018 t=135.5s
+[09:41:30] wall time 306s
+[09:41:35] Dropped 63 exact duplicate rows
+[09:41:54] twin cpu fold 0 seed 42: rmse=7.6327 mse=0.03881 t=0.5s
+[09:42:39] qnn gpu fold 0 seed 42: rmse=9.0991 mse=0.11450 t=43.3s
+[09:42:40] hybrid gpu fold 0 seed 42: rmse=8.3425 mse=0.06018 t=44.1s
+[09:42:40] qnn gpu fold 0 seed 43: rmse=9.0519 mse=0.11650 t=44.0s
+[09:42:40] twin cpu fold 0 seed 43: rmse=7.3253 mse=0.03310 t=0.7s
+[09:43:23] hybrid gpu fold 0 seed 43: rmse=7.5515 mse=0.05260 t=43.6s
+[09:43:23] qnn gpu fold 0 seed 44: rmse=9.7735 mse=0.11776 t=42.9s
+[09:43:23] twin cpu fold 0 seed 44: rmse=7.6557 mse=0.03332 t=0.4s
+[09:43:24] hybrid gpu fold 0 seed 44: rmse=7.9633 mse=0.06277 t=43.5s
+[09:43:24] twin cpu fold 1 seed 42: rmse=7.0506 mse=0.04223 t=0.4s
+[09:44:08] qnn gpu fold 1 seed 42: rmse=7.5410 mse=0.14237 t=45.1s
+[09:44:09] hybrid gpu fold 1 seed 42: rmse=5.7409 mse=0.09231 t=45.9s
+[09:44:10] twin cpu fold 1 seed 43: rmse=5.4460 mse=0.04624 t=0.8s
+[09:44:10] qnn gpu fold 1 seed 43: rmse=7.9072 mse=0.13818 t=45.4s
+[09:45:00] hybrid gpu fold 1 seed 43: rmse=7.3835 mse=0.07373 t=51.5s
+[09:45:01] twin cpu fold 1 seed 44: rmse=6.3269 mse=0.04571 t=1.2s
+[09:45:01] qnn gpu fold 1 seed 44: rmse=6.6346 mse=0.11726 t=51.5s
+[09:45:02] hybrid gpu fold 1 seed 44: rmse=7.4112 mse=0.05822 t=52.3s
+[09:45:03] twin cpu fold 2 seed 42: rmse=9.2710 mse=0.04017 t=1.2s
+[09:45:48] qnn gpu fold 2 seed 42: rmse=10.0936 mse=0.10987 t=47.4s
+[09:45:49] hybrid gpu fold 2 seed 42: rmse=9.4630 mse=0.05123 t=47.7s
+[09:45:50] twin cpu fold 2 seed 43: rmse=8.5280 mse=0.03020 t=0.7s
+[09:45:50] qnn gpu fold 2 seed 43: rmse=10.4296 mse=0.10680 t=46.6s
+[09:46:35] hybrid gpu fold 2 seed 43: rmse=11.6561 mse=0.06050 t=46.5s
+[09:46:35] qnn gpu fold 2 seed 44: rmse=12.8941 mse=0.10753 t=45.7s
+[09:46:35] twin cpu fold 2 seed 44: rmse=10.0927 mse=0.03719 t=0.7s
+[09:46:36] hybrid gpu fold 2 seed 44: rmse=12.6862 mse=0.05576 t=46.5s
+[09:46:37] twin cpu fold 3 seed 42: rmse=6.8647 mse=0.03936 t=0.6s
+[09:47:21] qnn gpu fold 3 seed 42: rmse=8.5870 mse=0.10223 t=46.2s
+[09:47:22] hybrid gpu fold 3 seed 42: rmse=8.0166 mse=0.07028 t=46.7s
+[09:47:23] twin cpu fold 3 seed 43: rmse=7.9696 mse=0.03339 t=0.6s
+[09:47:23] qnn gpu fold 3 seed 43: rmse=8.3562 mse=0.11228 t=46.3s
+[09:48:18] hybrid gpu fold 3 seed 43: rmse=7.4453 mse=0.04957 t=57.0s
+[09:48:19] qnn gpu fold 3 seed 44: rmse=8.8848 mse=0.11041 t=56.8s
+[09:48:20] twin cpu fold 3 seed 44: rmse=8.0788 mse=0.04099 t=1.2s
+[09:48:22] hybrid gpu fold 3 seed 44: rmse=7.6083 mse=0.06569 t=58.7s
+[09:48:23] twin cpu fold 4 seed 42: rmse=12.9180 mse=0.02824 t=1.2s
+[09:49:19] qnn gpu fold 4 seed 42: rmse=13.7010 mse=0.09647 t=59.9s
+[09:49:21] hybrid gpu fold 4 seed 42: rmse=15.7037 mse=0.05023 t=61.1s
+[09:49:22] twin cpu fold 4 seed 43: rmse=13.6384 mse=0.02640 t=1.1s
+[09:49:24] qnn gpu fold 4 seed 43: rmse=13.7746 mse=0.09390 t=61.2s
+[09:50:19] hybrid gpu fold 4 seed 43: rmse=14.9295 mse=0.06220 t=60.1s
+[09:50:21] twin cpu fold 4 seed 44: rmse=14.3151 mse=0.03233 t=1.1s
+[09:50:21] qnn gpu fold 4 seed 44: rmse=14.3221 mse=0.11204 t=59.7s
+[09:50:26] hybrid gpu fold 4 seed 44: rmse=13.3028 mse=0.04858 t=61.1s
+model  hybrid    qnn  rbf_krr   twin
+fold                                
+0        7.95   9.31     7.06   7.54
+1        6.85   7.36     5.74   6.27
+2       11.27  11.14     8.82   9.30
+3        7.69   8.61     6.81   7.64
+4       14.65  13.93    11.78  13.62
+model  hybrid    qnn  rbf_krr  twin
+mean     9.68  10.07     8.04  8.87
+std      3.25   2.56     2.36  2.86
+model
+hybrid     51.1
+qnn        49.5
+rbf_krr     1.5
+twin        0.8
+[09:50:27] wall time 515s

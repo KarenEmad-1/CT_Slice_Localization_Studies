@@ -1,0 +1,122 @@
+{
+  "fast": false,
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "inputs": [
+    "pca",
+    "cluster"
+  ],
+  "qubits": [
+    4,
+    6,
+    8
+  ],
+  "n_per_patient": 20,
+  "angle_percentiles": [
+    1,
+    99
+  ],
+  "gamma_q": [
+    0.05,
+    0.1,
+    0.2,
+    0.5,
+    1.0
+  ],
+  "gamma_rbf": [
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0
+  ],
+  "alphas": [
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "inner_folds": 3,
+  "vqr_layers": 3,
+  "vqr_lr": 0.05,
+  "vqr_epochs": 30,
+  "vqr_batch": 64,
+  "mlp_max_iter": 2000,
+  "hgb_iter": 200,
+  "conc_qubits": [
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "conc_gammas": [
+    0.05,
+    0.1,
+    0.2,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "conc_rows": 600,
+  "grad_qubits": [
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "grad_layers": [
+    1,
+    3,
+    6
+  ],
+  "grad_starts": 60,
+  "unit_test_qubits": [
+    4,
+    6,
+    8
+  ],
+  "unit_test_tol": 1e-10,
+  "out": "results",
+  "figs": "figures",
+  "seed": 42,
+  "models": [
+    "q_product",
+    "q_iqp",
+    "vqr",
+    "rbf_krr",
+    "mlp",
+    "hgb_sub",
+    "hgb_full"
+  ],
+  "device": "default.qubit (noise-free statevector)",
+  "split": "cs.split_dev_test (seed 42)",
+  "outer_folds": "cs.grouped_folds(g, 5, 42)",
+  "inner_folds_fn": "cs.grouped_folds(g_subsample, 3, 42)",
+  "cluster_inputs": {
+    "K": 24,
+    "min_size": 5,
+    "ranking": "|Spearman| with target"
+  },
+  "gp": "prior variance var(y_train), noise alpha*var(y_train), mean function mean(y_train)",
+  "vqr_n_params": {
+    "4": 38,
+    "6": 56,
+    "8": 74
+  },
+  "mlp_hidden": {
+    "4": 6,
+    "6": 7,
+    "8": 7
+  },
+  "reference_lines": {
+    "all_features_hgb_test_rmse": 5.24,
+    "study2_best_test_rmse": 4.63
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "python": "3.12.3",
+  "executable": "C:\\Users\\001\\venvs\\ct_qml\\Scripts\\python.exe",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "sklearn": "1.10.0",
+  "pandas": "3.1.2",
+  "pennylane": "0.45.1",
+  "matplotlib": "3.11.2",
+  "pyarrow": "26.0.1",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

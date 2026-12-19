@@ -1,0 +1,3 @@
+input,qubits,epoch,train_mse_scaled
+pca,4,1,0.22740126790424858
+pca,4,2,0.14832628076296206

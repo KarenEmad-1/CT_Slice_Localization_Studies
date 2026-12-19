@@ -1,0 +1,27 @@
+{
+  "layers": 3,
+  "lr": 0.02,
+  "epochs": 60,
+  "batch": 64,
+  "init_sd": 0.1,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "qubits": [
+    4,
+    6,
+    8
+  ],
+  "tuned": false,
+  "test_set_used": false,
+  "wall_time_s": 1104.0
+}

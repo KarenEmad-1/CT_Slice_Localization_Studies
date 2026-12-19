@@ -1,0 +1,13 @@
+{
+  "n_rows": 43275,
+  "n_unique_targets": 43203,
+  "n_features": 384,
+  "n_varying_features": 379,
+  "zero_share": 0.6503832081648373,
+  "median_gap_between_slices": 0.06361100000000164,
+  "pca_variance_8": 0.4760323399971595,
+  "pca_variance_12": 0.5367133547172357,
+  "distance_adjacent_slices": 3.175263335239214,
+  "distance_random_slices": 25.954490216233907,
+  "linear_cv_rmse_pca8": 12.088575664155325
+}

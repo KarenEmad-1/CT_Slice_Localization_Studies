@@ -1,0 +1,5 @@
+fold,input,n_train_rows,n_subsample,n_val_rows,n_train_patients,n_val_patients,n_kept_clusters,top_abs_spearman
+0,pca,34089,300,9186,60,17,,
+0,cluster,34089,300,9186,60,17,16,"[0.5126, 0.382, 0.3069, 0.3014]"
+1,pca,34958,315,8317,63,14,,
+1,cluster,34958,315,8317,63,14,16,"[0.5224, 0.3656, 0.3113, 0.2536]"
