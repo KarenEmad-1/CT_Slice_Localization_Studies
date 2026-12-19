@@ -68,6 +68,13 @@ The study also reports how stable each method's selection is across folds, how m
 
 `addendum_feature_identification/` adds a section to the report that lists the **exact features** each method selected, verified against the stored fold selections.
 
+**Known issues in Study 1:**
+
+- Sequential forward selection (SFS) only searches the F-test's top 40 features, so SFS at k = 40 returns exactly those 40.
+- The baseline appears as two rows per model in `results/summary.csv`, because the number of non-constant features varies by fold (378 or 379).
+- The grid of feature counts stops at 160, and the filter methods had not levelled off by then.
+- Cross-validation is a single repeat of 5 folds.
+
 ## Study 2: Simple feature clustering
 
 `feature_clustering_simple/run_simple.py`:
