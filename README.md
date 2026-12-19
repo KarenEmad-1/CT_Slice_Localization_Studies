@@ -1,4 +1,4 @@
-# CT Slice Localization: Feature Selection, Dimensionality Reduction and Feature Clustering
+# CT Slice Localization Studies: Feature Selection, Clustering and Quantum Machine Learning
 
 Predict **where an axial CT slice sits in the body** (0 = head, 100 = feet) from 384 polar-histogram features, while using as few features as possible.
 
